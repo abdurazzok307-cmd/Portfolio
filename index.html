@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Abdurazzoq — Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Abdurazzoq — Full Stack Developer. React, Node.js, Express va MongoDB bilan zamonaviy veb-ilovalar yarataman."
+    />
+    <meta name="theme-color" content="#0A0A0F" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdurazzoq — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="React, Node.js, Express va MongoDB bilan zamonaviy veb-ilovalar."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          if (t === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Saytni ko'rish uchun brauzeringizda JavaScript'ni yoqing.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
